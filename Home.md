@@ -1,7 +1,7 @@
 # Welcome to the Colony wiki!
 
 
-This is a WIP project that aims to make a game inspired by the Outpost franchise. This is mostly a programming exercise for me, but I accept any help and PR to advance the project.
+This is a WIP project that aims to make a game inspired by the Outpost franchise. Other inspirations come from themes in Battlestar Galactica and Dune. This is mostly a programming exercise for me, but I accept any help or any PR to advance the project.
 
 
 # Current tasks:
