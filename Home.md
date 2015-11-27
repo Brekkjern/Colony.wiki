@@ -25,3 +25,4 @@ This is a WIP project that aims to make a game inspired by the Outpost franchise
 
 ### Game logic
 - [ ] Colony power generation
+- [X] Move global variables into its own module
