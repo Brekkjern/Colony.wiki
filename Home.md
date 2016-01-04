@@ -1,7 +1,7 @@
 # Welcome to the Colony wiki!
 
 
-This is a WIP project that aims to make a game inspired by the Outpost franchise. Other inspirations come from themes in Battlestar Galactica and Dune. This is mostly a programming exercise for me, but I accept any help or any PR to advance the project.
+This is a WIP project that aims to make a game inspired by the Outpost franchise. Other inspirations come from themes in Battlestar Galactica and Dune. This is mostly a programming exercise for me, but I accept any help or pull request to advance the project.
 
 
 # Current tasks:
@@ -19,10 +19,10 @@ This is a WIP project that aims to make a game inspired by the Outpost franchise
  - [ ] Finish composition
  - [ ] Finish factory logic
 - [ ] Finish colony class
- - [ ] Finish power logic
+ - [X] Finish power logic
  - [ ] Finish food logic
 - [ ] Create "game" class handling all game objects
 
 ### Game logic
-- [ ] Colony power generation
+- [X] Colony power generation
 - [X] Move global variables into its own module
